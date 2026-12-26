@@ -160,4 +160,4 @@ cinco minutos.
 
 ---
 
-*Emulador Yuzu · Actualizado 2026-12-25 · Compartido bajo licencia MIT*
+*Emulador Yuzu · Actualizado 2026-12-26 · Compartido bajo licencia MIT*
